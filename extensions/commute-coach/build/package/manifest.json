@@ -1,0 +1,46 @@
+{
+  "format": 1,
+  "name": "commute-coach",
+  "icon": "icon.png",
+  "displayName": "Commute Coach",
+  "displayNameHe": "מאמן נסיעות",
+  "version": "1.0.0",
+  "release": 1,
+  "minKav": 48,
+  "api": 5,
+  "description": "Learns the trips you repeat and, at the time you usually make them, puts the next one on Home: when to leave, which line, and how late it is running. It reads your recent trips (only if you allow it), remembers them on this phone, and asks Kav's own planner for live times. Nothing leaves your phone except the planner request Kav already makes.",
+  "descriptionHe": "לומד את הנסיעות שאתם חוזרים עליהן ובשעה שבה אתם בדרך כלל עושים אותן מציג בבית את הבאה: מתי לצאת, באיזה קו וכמה הוא מאחר. קורא את הנסיעות האחרונות שלכם (רק אם אישרתם), שומר אותן בטלפון הזה ושואל את המתכנן של Kav על זמנים בזמן אמת. שום דבר לא יוצא מהטלפון מלבד בקשת המתכנן ש-Kav כבר שולח.",
+  "native": { "dex": "classes.dex", "entry": "org.example.commutecoach.CommuteCoach" },
+  "adds": ["location", "settings"],
+  "contributions": [
+    { "id": "history", "capability": "trips.history" },
+    { "id": "card", "capability": "slot.home" },
+    { "id": "screens", "capability": "page.provide" }
+  ],
+  "pages": [
+    { "id": "usual", "title": { "en": "Usual trips", "he": "נסיעות קבועות" }, "tab": true }
+  ],
+  "settings": [
+    {
+      "key": "min_trips", "type": "number",
+      "label": { "en": "Trips that make a routine", "he": "מספר נסיעות שנחשב שגרה" },
+      "min": 2, "max": 8, "default": 3, "step": 1
+    },
+    {
+      "key": "window", "type": "number",
+      "label": { "en": "Match the usual time within", "he": "התאמה לשעה הרגילה בטווח של" },
+      "min": 30, "max": 180, "default": 75, "step": 15,
+      "unit": { "en": "min", "he": "דק׳" }
+    },
+    {
+      "key": "location", "type": "toggle", "default": true,
+      "label": { "en": "Use my phone's last known location as the start", "he": "שימוש במיקום האחרון של הטלפון כנקודת התחלה" }
+    }
+  ],
+  "reasons": {
+    "slot.home": { "en": "Shows your next usual trip on Home", "he": "מציג בבית את הנסיעה הקבועה הבאה" },
+    "page.provide": { "en": "A page listing the routine trips it learned", "he": "דף עם הנסיעות הקבועות שנלמדו" },
+    "location": { "en": "Reads the last known location, only while Home is open", "he": "קורא את המיקום האחרון הידוע, רק כשהבית פתוח" },
+    "data": { "en": "Your trip history is kept on this phone only", "he": "היסטוריית הנסיעות נשמרת בטלפון זה בלבד" }
+  }
+}

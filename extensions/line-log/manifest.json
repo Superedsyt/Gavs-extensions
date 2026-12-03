@@ -1,0 +1,37 @@
+{
+  "format": 1,
+  "name": "line-log",
+  "icon": "icon.png",
+  "displayName": "Line Log",
+  "displayNameHe": "יומן קווים",
+  "version": "1.0.0",
+  "release": 1,
+  "minKav": 48,
+  "api": 5,
+  "description": "A passport of the lines you ride. Every trip you follow in Kav adds its bus, train and light rail lines to your log, with ride counts, your last journey on each, and a rank that grows as you collect more. Everything stays on your phone.",
+  "descriptionHe": "דרכון הקווים שלכם. כל נסיעה שאתם עוקבים אחריה ב-Kav מוסיפה ליומן את קווי האוטובוס, הרכבת והרכבת הקלה שלה, עם מספר נסיעות, המסע האחרון בכל קו ודרגה שעולה ככל שאוספים עוד. הכול נשאר בטלפון.",
+  "native": { "dex": "classes.dex", "entry": "org.example.linelog.LineLog" },
+  "adds": ["settings"],
+  "contributions": [
+    { "id": "follow", "capability": "trips.follow" },
+    { "id": "card", "capability": "slot.home" },
+    { "id": "screens", "capability": "page.provide" }
+  ],
+  "pages": [
+    { "id": "log", "title": { "en": "Line Log", "he": "יומן קווים" }, "tab": true }
+  ],
+  "settings": [
+    {
+      "key": "toast",
+      "type": "toggle",
+      "label": { "en": "Show a message when I collect a new line", "he": "הצגת הודעה כשאני אוסף קו חדש" },
+      "default": true
+    }
+  ],
+  "reasons": {
+    "slot.home": { "en": "Shows your line count and rank on Home", "he": "מציג בבית את מספר הקווים והדרגה שלכם" },
+    "page.provide": { "en": "Your full log, with a tab you can pin", "he": "היומן המלא, עם לשונית שאפשר לקבע" },
+    "settings": { "en": "Erase your log from the settings page", "he": "מחיקת היומן מדף ההגדרות" },
+    "data": { "en": "Your log is stored on this phone only", "he": "היומן נשמר בטלפון זה בלבד" }
+  }
+}
