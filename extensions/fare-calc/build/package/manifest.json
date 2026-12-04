@@ -1,0 +1,171 @@
+{
+  "format": 1,
+  "name": "fare-calc",
+  "icon": "icon.png",
+  "issues": "https://github.com/Superedsyt/Gavs-extensions/issues",
+  "displayName": "Fare Calculator",
+  "displayNameHe": "מחשבון תעריף",
+  "version": "1.0.1",
+  "release": 2,
+  "minKav": 48,
+  "api": 5,
+  "description": "Adds a line under every search result with the fare band and the cost of the trip, and compares the alternatives: which is cheapest, how much more the others cost and how many minutes they save. Uses the fare Kav's planner gives; when it gives none, estimates it from prices you set. Tap the line to see every alternative side by side. Nothing leaves your phone.",
+  "descriptionHe": "מוסיף שורה מתחת לכל תוצאת חיפוש עם רצועת התעריף ועלות הנסיעה, ומשווה בין החלופות: מי הזולה ביותר, כמה יותר עולות האחרות וכמה דקות הן חוסכות. משתמש בתעריף שהמתכנן של Kav נותן, וכשאין כזה מעריך אותו לפי מחירים שתקבעו. הקישו על השורה כדי לראות את כל החלופות זו לצד זו. שום דבר לא יוצא מהטלפון.",
+  "native": {
+    "dex": "classes.dex",
+    "entry": "org.example.farecalc.FareCalc"
+  },
+  "contributions": [
+    {
+      "id": "line",
+      "capability": "slot.results"
+    },
+    {
+      "id": "mark",
+      "capability": "results.annotate"
+    }
+  ],
+  "settings": [
+    {
+      "key": "discount",
+      "type": "number",
+      "label": {
+        "en": "Your discount (set 0 if the planner's fare already has it)",
+        "he": "ההנחה שלכם (0 אם התעריף של המתכנן כבר כולל אותה)"
+      },
+      "min": 0,
+      "max": 100,
+      "default": 0,
+      "step": 5,
+      "unit": {
+        "en": "%",
+        "he": "%"
+      }
+    },
+    {
+      "key": "use_planner_fare",
+      "type": "toggle",
+      "default": true,
+      "label": {
+        "en": "Use the planner's fare when it has one",
+        "he": "שימוש בתעריף של המתכנן כשיש כזה"
+      }
+    },
+    {
+      "key": "local_price",
+      "type": "number",
+      "label": {
+        "en": "Local fare, for estimates",
+        "he": "תעריף עירוני, להערכות"
+      },
+      "min": 1,
+      "max": 30,
+      "default": 8,
+      "step": 0.5,
+      "unit": {
+        "en": "₪",
+        "he": "₪"
+      }
+    },
+    {
+      "key": "regional_price",
+      "type": "number",
+      "label": {
+        "en": "Regional fare, for estimates",
+        "he": "תעריף אזורי, להערכות"
+      },
+      "min": 1,
+      "max": 60,
+      "default": 16,
+      "step": 0.5,
+      "unit": {
+        "en": "₪",
+        "he": "₪"
+      }
+    },
+    {
+      "key": "long_price",
+      "type": "number",
+      "label": {
+        "en": "Long-distance fare, for estimates",
+        "he": "תעריף בין־עירוני, להערכות"
+      },
+      "min": 1,
+      "max": 120,
+      "default": 24,
+      "step": 1,
+      "unit": {
+        "en": "₪",
+        "he": "₪"
+      }
+    },
+    {
+      "key": "local_km",
+      "type": "number",
+      "label": {
+        "en": "A trip up to this far is local",
+        "he": "נסיעה עד מרחק זה היא עירונית"
+      },
+      "min": 3,
+      "max": 60,
+      "default": 15,
+      "step": 1,
+      "unit": {
+        "en": "km",
+        "he": "ק״מ"
+      }
+    },
+    {
+      "key": "long_km",
+      "type": "number",
+      "label": {
+        "en": "Up to this far is regional, beyond is long distance",
+        "he": "עד מרחק זה אזורית, מעבר לזה בין־עירונית"
+      },
+      "min": 10,
+      "max": 150,
+      "default": 40,
+      "step": 5,
+      "unit": {
+        "en": "km",
+        "he": "ק״מ"
+      }
+    },
+    {
+      "key": "transfer_minutes",
+      "type": "number",
+      "label": {
+        "en": "A local fare covers changes within",
+        "he": "תעריף עירוני מכסה החלפות בטווח של"
+      },
+      "min": 30,
+      "max": 180,
+      "default": 90,
+      "step": 15,
+      "unit": {
+        "en": "min",
+        "he": "דק׳"
+      }
+    }
+  ],
+  "tags": {
+    "cheapest": {
+      "en": "Cheapest",
+      "he": "הכי זול"
+    }
+  },
+  "reasons": {
+    "slot.results": {
+      "en": "Adds a fare line under each search result",
+      "he": "מוסיף שורת תעריף מתחת לכל תוצאת חיפוש"
+    },
+    "results.annotate": {
+      "en": "Tags the cheapest route of a search",
+      "he": "מסמן את המסלול הזול ביותר בחיפוש"
+    },
+    "searches": {
+      "en": "Reads the routes of your searches to work out fares",
+      "he": "קורא את המסלולים בחיפושים כדי לחשב תעריפים"
+    }
+  }
+}
