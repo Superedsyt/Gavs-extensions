@@ -2,6 +2,7 @@
   "format": 1,
   "name": "line-log",
   "icon": "icon.png",
+  "issues": "https://github.com/Superedsyt/Gavs-extensions/issues",
   "displayName": "Line Log",
   "displayNameHe": "יומן קווים",
   "version": "1.0.0",

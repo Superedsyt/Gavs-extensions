@@ -60,7 +60,7 @@ class Views(private val kav: Kav, private val coach: Coach, private val l: L) {
         else -> null
     }
 
-    private fun summary(r: Result): String {
+    fun summary(r: Result): String {
         val route = r.route ?: return ""
         val leave = clock(route.optLong("dep"))
         val ride = firstRide(route)

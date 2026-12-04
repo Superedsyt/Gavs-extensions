@@ -53,7 +53,7 @@ class Coach(private val kav: Kav) {
         }
     }
 
-    private fun settings(): JSONObject = try {
+    fun settings(): JSONObject = try {
         JSONObject(kav.settings())
     } catch (e: Exception) {
         JSONObject()
@@ -89,12 +89,20 @@ class Coach(private val kav: Kav) {
         val now = System.currentTimeMillis()
         val loc = if (useLocation) Locator.last(kav.context()) else null
         val pick = clusters(trips)
-            .map { it to score(it, now, window) }
+            .map { it to score(it, now, now, window) }
             .filter { it.second >= minTrips * 0.7 }
             .sortedByDescending { it.second }
             .firstOrNull { loc == null || metres(loc.lat, loc.lon, it.first.lat, it.first.lon) > 400 }
             ?.first ?: return Result(State.NO_MATCH, seen = trips.size)
 
+        return planFor(pick, loc)
+    }
+
+    /**
+     * Plans a trip to one of the places now: from the phone's location when there is one, else from where the rider
+     * most often starts. Asks the network, so never on the main thread.
+     */
+    fun planFor(pick: Cluster, loc: Spot?): Result {
         val origin = loc ?: commonOrigin(pick) ?: return Result(State.NO_ORIGIN, cluster = pick)
         val query = JSONObject()
             .put("from", JSONArray().put(origin.lat).put(origin.lon))

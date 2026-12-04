@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "name": "my-way",
+  "icon": "icon.png",
+  "issues": "https://github.com/Superedsyt/Gavs-extensions/issues",
+  "displayName": "My Way",
+  "displayNameHe": "הדרך שלי",
+  "version": "1.0.0",
+  "release": 1,
+  "minKav": 48,
+  "api": 5,
+  "description": "Choose where you change and which line you take for trips you pick. A rule says: for trips from A to B (or any trip), the route must change at this stop or station and/or use one of these lines. Routes that don't fit are hidden, with the reason shown, and Kav's planner is asked again at nearby times so a matching route can be found. Your rules stay on this phone.",
+  "descriptionHe": "בחרו איפה להחליף ובאיזה קו לנסוע בנסיעות שתבחרו. כלל אומר: בנסיעות מ-א ל-ב (או בכל נסיעה), המסלול חייב להחליף בתחנה הזו ו/או להשתמש באחד הקווים האלה. מסלולים שלא מתאימים מוסתרים, עם הסיבה, והמתכנן של Kav נשאל שוב בזמנים קרובים כדי למצוא מסלול מתאים. הכללים נשארים בטלפון הזה.",
+  "native": { "dex": "classes.dex", "entry": "org.example.myway.MyWay" },
+  "adds": ["settings"],
+  "contributions": [
+    { "id": "filter", "capability": "results.filter" },
+    { "id": "mark", "capability": "results.annotate" },
+    { "id": "more", "capability": "results.add" },
+    { "id": "screens", "capability": "page.provide" }
+  ],
+  "pages": [
+    { "id": "rules", "title": { "en": "My Way rules", "he": "הכללים שלי" }, "tab": true }
+  ],
+  "settings": [
+    {
+      "key": "radius", "type": "number",
+      "label": { "en": "A trip matches a rule's start and end within", "he": "נסיעה מתאימה להתחלה ולסיום של כלל בטווח של" },
+      "min": 200, "max": 2000, "default": 700, "step": 100,
+      "unit": { "en": "m", "he": "מ׳" }
+    },
+    {
+      "key": "change_radius", "type": "number",
+      "label": { "en": "A change counts as at the chosen stop within", "he": "החלפה נחשבת בתחנה שנבחרה בטווח של" },
+      "min": 100, "max": 500, "default": 250, "step": 50,
+      "unit": { "en": "m", "he": "מ׳" }
+    }
+  ],
+  "tags": {
+    "mine": { "en": "Your rule", "he": "הכלל שלך" }
+  },
+  "reasons": {
+    "results.filter": { "en": "Hides routes that don't fit a rule you made", "he": "מסתיר מסלולים שלא מתאימים לכלל שיצרתם" },
+    "results.annotate": { "en": "Marks routes that fit one of your rules", "he": "מסמן מסלולים שמתאימים לאחד הכללים שלכם" },
+    "results": { "en": "Adds routes from Kav's planner at nearby times", "he": "מוסיף מסלולים מהמתכנן של Kav בזמנים קרובים" },
+    "searches": { "en": "Reads the start and end of your searches to match rules", "he": "קורא את ההתחלה והסיום של החיפושים כדי להתאים כללים" },
+    "page.provide": { "en": "A page where you make and edit your rules", "he": "דף שבו יוצרים וערכים את הכללים" },
+    "data": { "en": "Your rules are kept on this phone only", "he": "הכללים נשמרים בטלפון זה בלבד" }
+  }
+}
