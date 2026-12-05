@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "kind": "theme",
+  "minKav": 48,
+  "api": 5,
+  "name": "season-independence-day",
+  "displayName": "Seasonal: Independence Day",
+  "displayNameHe": "עונתי: יום העצמאות",
+  "version": "1.0.0",
+  "release": 1,
+  "description": "Flag blue and white with a bright sky accent. Dark, OLED and light looks, with a map to match. Colors only.",
+  "descriptionHe": "כחול דגל ולבן עם צבע הדגשה תכלת בוהק. מראה כהה, OLED ובהיר, עם מפה תואמת. צבעים בלבד.",
+  "contributions": [],
+  "theme": {
+    "looks": {
+      "dark": {
+        "bg": "#0A2A5E",
+        "surface": "#193768",
+        "surfaceRaised": "#254170",
+        "fill": "#2F4A76",
+        "fillStrong": "#455D85",
+        "separator": "#546A8E",
+        "borderStrong": "#8494AE",
+        "text": "#F5F6F9",
+        "textSecondary": "#C9D0DC",
+        "textTertiary": "#A2AEC2",
+        "surface2": "#1E3B6B",
+        "surface3": "#2A4673",
+        "surface4": "#36507B",
+        "sunken": "#061B3D",
+        "routeIdle": "#919FB7",
+        "realtime": "#6EE7B7",
+        "problem": "#FFC66B",
+        "critical": "#FF8A8A",
+        "accent": "#6EC1FF"
+      },
+      "oled": {
+        "bg": "#000000",
+        "surface": "#04132A",
+        "surfaceRaised": "#08224B",
+        "fill": "#2F4A76",
+        "fillStrong": "#455D85",
+        "separator": "#546A8E",
+        "borderStrong": "#8494AE",
+        "text": "#F5F6F9",
+        "textSecondary": "#C9D0DC",
+        "textTertiary": "#A2AEC2",
+        "surface2": "#1E3B6B",
+        "surface3": "#2A4673",
+        "surface4": "#36507B",
+        "sunken": "#000000",
+        "routeIdle": "#919FB7",
+        "realtime": "#6EE7B7",
+        "problem": "#FFC66B",
+        "critical": "#FF8A8A",
+        "accent": "#6EC1FF"
+      },
+      "light": {
+        "bg": "#F4F9FF",
+        "surface": "#FCFDFF",
+        "surfaceRaised": "#FFFFFF",
+        "fill": "#E8EDF2",
+        "fillStrong": "#DCE0E6",
+        "separator": "#BEC2C7",
+        "borderStrong": "#6E7073",
+        "text": "#02060E",
+        "textSecondary": "#04132A",
+        "textTertiary": "#061A3A",
+        "surface2": "#EDF2F7",
+        "surface3": "#E5EAF0",
+        "surface4": "#DEE3E8",
+        "sunken": "#EAEFF5",
+        "routeIdle": "#7A7C80",
+        "realtime": "#0A7D55",
+        "problem": "#8A5300",
+        "critical": "#B3261E",
+        "accent": "#2375C7"
+      }
+    },
+    "map": {
+      "dark": {
+        "ground": "#082046",
+        "ink": "#CBD1DD",
+        "water": "#0F3F82"
+      },
+      "oled": {
+        "ground": "#000000",
+        "ink": "#C9CACC",
+        "water": "#0F3F82"
+      },
+      "light": {
+        "ground": "#F6FAFF",
+        "ink": "#02060E",
+        "water": "#BFD9F5"
+      }
+    }
+  }
+}

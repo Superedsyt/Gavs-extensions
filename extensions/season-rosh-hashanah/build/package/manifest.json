@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "kind": "theme",
+  "minKav": 48,
+  "api": 5,
+  "name": "season-rosh-hashanah",
+  "displayName": "Seasonal: Rosh Hashanah",
+  "displayNameHe": "עונתי: ראש השנה",
+  "version": "1.0.0",
+  "release": 1,
+  "description": "Deep honey-brown with golden honey and apple tones. Dark, OLED and light looks, with a map to match. Colors only.",
+  "descriptionHe": "חום דבש עמוק עם גווני דבש זהוב ותפוח. מראה כהה, OLED ובהיר, עם מפה תואמת. צבעים בלבד.",
+  "contributions": [],
+  "theme": {
+    "looks": {
+      "dark": {
+        "bg": "#2A1208",
+        "surface": "#372017",
+        "surfaceRaised": "#412C23",
+        "fill": "#4A362D",
+        "fillStrong": "#5D4B43",
+        "separator": "#6A5952",
+        "borderStrong": "#948884",
+        "text": "#F6F6F5",
+        "textSecondary": "#D0CBC9",
+        "textTertiary": "#AEA5A1",
+        "surface2": "#3B251C",
+        "surface3": "#463128",
+        "surface4": "#503D34",
+        "sunken": "#1B0C05",
+        "routeIdle": "#9F9490",
+        "realtime": "#6EE7B7",
+        "problem": "#FFC66B",
+        "critical": "#FF8A8A",
+        "accent": "#F5B342"
+      },
+      "oled": {
+        "bg": "#000000",
+        "surface": "#130804",
+        "surfaceRaised": "#220E06",
+        "fill": "#4A362D",
+        "fillStrong": "#5D4B43",
+        "separator": "#6A5952",
+        "borderStrong": "#948884",
+        "text": "#F6F6F5",
+        "textSecondary": "#D0CBC9",
+        "textTertiary": "#AEA5A1",
+        "surface2": "#3B251C",
+        "surface3": "#463128",
+        "surface4": "#503D34",
+        "sunken": "#000000",
+        "routeIdle": "#9F9490",
+        "realtime": "#6EE7B7",
+        "problem": "#FFC66B",
+        "critical": "#FF8A8A",
+        "accent": "#F5B342"
+      },
+      "light": {
+        "bg": "#FFF7E6",
+        "surface": "#FFFDF8",
+        "surfaceRaised": "#FFFFFF",
+        "fill": "#F2EBDA",
+        "fillStrong": "#E6DECF",
+        "separator": "#C7C1B3",
+        "borderStrong": "#736F67",
+        "text": "#060301",
+        "textSecondary": "#130804",
+        "textTertiary": "#1A0B05",
+        "surface2": "#F7F0DF",
+        "surface3": "#F0E8D8",
+        "surface4": "#E8E1D1",
+        "sunken": "#F5EDDD",
+        "routeIdle": "#807C73",
+        "realtime": "#0A7D55",
+        "problem": "#8A5300",
+        "critical": "#B3261E",
+        "accent": "#C74A23"
+      }
+    },
+    "map": {
+      "dark": {
+        "ground": "#200E06",
+        "ink": "#D1CDCA",
+        "water": "#3A2A22"
+      },
+      "oled": {
+        "ground": "#000000",
+        "ink": "#CACAC9",
+        "water": "#3A2A22"
+      },
+      "light": {
+        "ground": "#FFF9EB",
+        "ink": "#060301",
+        "water": "#EBD9C2"
+      }
+    }
+  }
+}

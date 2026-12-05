@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "kind": "theme",
+  "minKav": 48,
+  "api": 5,
+  "name": "season-hanukkah",
+  "displayName": "Seasonal: Hanukkah",
+  "displayNameHe": "עונתי: חנוכה",
+  "version": "1.0.0",
+  "release": 1,
+  "description": "Midnight blue with a gold accent. Dark, OLED and light looks, with a map to match. Colors only.",
+  "descriptionHe": "כחול חצות עם צבע הדגשה זהוב. מראה כהה, OLED ובהיר, עם מפה תואמת. צבעים בלבד.",
+  "contributions": [],
+  "theme": {
+    "looks": {
+      "dark": {
+        "bg": "#0A1630",
+        "surface": "#19243C",
+        "surfaceRaised": "#253047",
+        "fill": "#2F394F",
+        "fillStrong": "#454E62",
+        "separator": "#545C6E",
+        "borderStrong": "#848A98",
+        "text": "#F5F6F7",
+        "textSecondary": "#C9CCD1",
+        "textTertiary": "#A2A6B0",
+        "surface2": "#1E2941",
+        "surface3": "#2A344B",
+        "surface4": "#364055",
+        "sunken": "#060E1F",
+        "routeIdle": "#9196A2",
+        "realtime": "#6EE7B7",
+        "problem": "#FFC66B",
+        "critical": "#FF8A8A",
+        "accent": "#F2C14E"
+      },
+      "oled": {
+        "bg": "#000000",
+        "surface": "#040A16",
+        "surfaceRaised": "#081226",
+        "fill": "#2F394F",
+        "fillStrong": "#454E62",
+        "separator": "#545C6E",
+        "borderStrong": "#848A98",
+        "text": "#F5F6F7",
+        "textSecondary": "#C9CCD1",
+        "textTertiary": "#A2A6B0",
+        "surface2": "#1E2941",
+        "surface3": "#2A344B",
+        "surface4": "#364055",
+        "sunken": "#000000",
+        "routeIdle": "#9196A2",
+        "realtime": "#6EE7B7",
+        "problem": "#FFC66B",
+        "critical": "#FF8A8A",
+        "accent": "#F2C14E"
+      },
+      "light": {
+        "bg": "#F2F6FF",
+        "surface": "#FBFCFF",
+        "surfaceRaised": "#FFFFFF",
+        "fill": "#E6EAF2",
+        "fillStrong": "#DADDE6",
+        "separator": "#BDC0C7",
+        "borderStrong": "#6D6F73",
+        "text": "#020307",
+        "textSecondary": "#040A16",
+        "textTertiary": "#060E1E",
+        "surface2": "#EBEFF7",
+        "surface3": "#E3E7F0",
+        "surface4": "#DCE0E8",
+        "sunken": "#E8ECF5",
+        "routeIdle": "#797B80",
+        "realtime": "#0A7D55",
+        "problem": "#8A5300",
+        "critical": "#B3261E",
+        "accent": "#386EDC"
+      }
+    },
+    "map": {
+      "dark": {
+        "ground": "#081024",
+        "ink": "#CBCED3",
+        "water": "#10305C"
+      },
+      "oled": {
+        "ground": "#000000",
+        "ink": "#C9CACB",
+        "water": "#10305C"
+      },
+      "light": {
+        "ground": "#F5F8FF",
+        "ink": "#020307",
+        "water": "#C6DBF5"
+      }
+    }
+  }
+}

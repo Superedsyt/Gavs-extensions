@@ -1,0 +1,17 @@
+{
+  "format": 1,
+  "name": "seasonal-theme-switcher",
+  "issues": "https://github.com/Superedsyt/Gavs-extensions/issues",
+  "icon": "icon.png",
+  "displayName": "Jewish Holiday Theme Controller",
+  "version": "0.3.1",
+  "release": 4,
+  "minKav": 48,
+  "api": 5,
+  "description": "Automatically switches among six installed Jewish-holiday themes by the Hebrew calendar and Israel sunset. Restores the previously selected theme outside those dates.",
+  "native": {
+    "dex": "classes.dex",
+    "entry": "org.example.kavseasonal.SeasonalController"
+  },
+  "contributions": []
+}

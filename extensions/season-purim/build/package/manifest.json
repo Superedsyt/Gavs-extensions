@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "kind": "theme",
+  "minKav": 48,
+  "api": 5,
+  "name": "season-purim",
+  "displayName": "Seasonal: Purim",
+  "displayNameHe": "עונתי: פורים",
+  "version": "1.0.0",
+  "release": 1,
+  "description": "Deep purple with a confetti-teal accent. Dark, OLED and light looks, with a map to match. Colors only.",
+  "descriptionHe": "סגול עמוק עם צבע הדגשה טורקיז קונפטי. מראה כהה, OLED ובהיר, עם מפה תואמת. צבעים בלבד.",
+  "contributions": [],
+  "theme": {
+    "looks": {
+      "dark": {
+        "bg": "#1E0F33",
+        "surface": "#2C1D3F",
+        "surfaceRaised": "#372949",
+        "fill": "#403352",
+        "fillStrong": "#544964",
+        "separator": "#625770",
+        "borderStrong": "#8E8799",
+        "text": "#F6F5F7",
+        "textSecondary": "#CECAD2",
+        "textTertiary": "#AAA4B1",
+        "surface2": "#302243",
+        "surface3": "#3B2E4E",
+        "surface4": "#463A58",
+        "sunken": "#140A21",
+        "routeIdle": "#9A93A3",
+        "realtime": "#6EE7B7",
+        "problem": "#FFC66B",
+        "critical": "#FF8A8A",
+        "accent": "#3DDCCB"
+      },
+      "oled": {
+        "bg": "#000000",
+        "surface": "#0E0717",
+        "surfaceRaised": "#180C29",
+        "fill": "#403352",
+        "fillStrong": "#544964",
+        "separator": "#625770",
+        "borderStrong": "#8E8799",
+        "text": "#F6F5F7",
+        "textSecondary": "#CECAD2",
+        "textTertiary": "#AAA4B1",
+        "surface2": "#302243",
+        "surface3": "#3B2E4E",
+        "surface4": "#463A58",
+        "sunken": "#000000",
+        "routeIdle": "#9A93A3",
+        "realtime": "#6EE7B7",
+        "problem": "#FFC66B",
+        "critical": "#FF8A8A",
+        "accent": "#3DDCCB"
+      },
+      "light": {
+        "bg": "#F7F1FF",
+        "surface": "#FDFBFF",
+        "surfaceRaised": "#FFFFFF",
+        "fill": "#EBE5F2",
+        "fillStrong": "#DED9E6",
+        "separator": "#C1BCC7",
+        "borderStrong": "#6F6C73",
+        "text": "#040208",
+        "textSecondary": "#0E0717",
+        "textTertiary": "#130920",
+        "surface2": "#F0EAF7",
+        "surface3": "#E8E3F0",
+        "surface4": "#E1DBE8",
+        "sunken": "#EDE7F5",
+        "routeIdle": "#7C7880",
+        "realtime": "#0A7D55",
+        "problem": "#8A5300",
+        "critical": "#B3261E",
+        "accent": "#8D52E0"
+      }
+    },
+    "map": {
+      "dark": {
+        "ground": "#160B26",
+        "ink": "#CFCCD4",
+        "water": "#2A1B5C"
+      },
+      "oled": {
+        "ground": "#000000",
+        "ink": "#CAC9CB",
+        "water": "#2A1B5C"
+      },
+      "light": {
+        "ground": "#F9F4FF",
+        "ink": "#040208",
+        "water": "#DAD0F5"
+      }
+    }
+  }
+}

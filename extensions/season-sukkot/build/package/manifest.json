@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "kind": "theme",
+  "minKav": 48,
+  "api": 5,
+  "name": "season-sukkot",
+  "displayName": "Seasonal: Sukkot",
+  "displayNameHe": "עונתי: סוכות",
+  "version": "1.0.0",
+  "release": 1,
+  "description": "Leafy greens with a citron-yellow accent. Dark, OLED and light looks, with a map to match. Colors only.",
+  "descriptionHe": "ירוקי עלים עם צבע הדגשה צהוב אתרוג. מראה כהה, OLED ובהיר, עם מפה תואמת. צבעים בלבד.",
+  "contributions": [],
+  "theme": {
+    "looks": {
+      "dark": {
+        "bg": "#0E2214",
+        "surface": "#1C2F22",
+        "surfaceRaised": "#293A2E",
+        "fill": "#324337",
+        "fillStrong": "#48574C",
+        "separator": "#56645A",
+        "borderStrong": "#86908A",
+        "text": "#F5F6F6",
+        "textSecondary": "#CACECB",
+        "textTertiary": "#A3ABA6",
+        "surface2": "#213427",
+        "surface3": "#2D3F33",
+        "surface4": "#394A3E",
+        "sunken": "#09160D",
+        "routeIdle": "#939C95",
+        "realtime": "#6EE7B7",
+        "problem": "#FFC66B",
+        "critical": "#FF8A8A",
+        "accent": "#D8E35A"
+      },
+      "oled": {
+        "bg": "#000000",
+        "surface": "#060F09",
+        "surfaceRaised": "#0B1B10",
+        "fill": "#324337",
+        "fillStrong": "#48574C",
+        "separator": "#56645A",
+        "borderStrong": "#86908A",
+        "text": "#F5F6F6",
+        "textSecondary": "#CACECB",
+        "textTertiary": "#A3ABA6",
+        "surface2": "#213427",
+        "surface3": "#2D3F33",
+        "surface4": "#394A3E",
+        "sunken": "#000000",
+        "routeIdle": "#939C95",
+        "realtime": "#6EE7B7",
+        "problem": "#FFC66B",
+        "critical": "#FF8A8A",
+        "accent": "#D8E35A"
+      },
+      "light": {
+        "bg": "#F3F8EC",
+        "surface": "#FBFDF9",
+        "surfaceRaised": "#FFFFFF",
+        "fill": "#E7ECE0",
+        "fillStrong": "#DBDFD4",
+        "separator": "#BEC1B8",
+        "borderStrong": "#6D706A",
+        "text": "#020503",
+        "textSecondary": "#060F09",
+        "textTertiary": "#09150C",
+        "surface2": "#ECF1E5",
+        "surface3": "#E4E9DE",
+        "surface4": "#DDE2D7",
+        "sunken": "#E9EEE3",
+        "routeIdle": "#7A7C76",
+        "realtime": "#0A7D55",
+        "problem": "#8A5300",
+        "critical": "#B3261E",
+        "accent": "#18863D"
+      }
+    },
+    "map": {
+      "dark": {
+        "ground": "#0A1A0F",
+        "ink": "#CBD0CD",
+        "water": "#12362E"
+      },
+      "oled": {
+        "ground": "#000000",
+        "ink": "#C9CACA",
+        "water": "#12362E"
+      },
+      "light": {
+        "ground": "#F5F9F0",
+        "ink": "#020503",
+        "water": "#CFE6DF"
+      }
+    }
+  }
+}

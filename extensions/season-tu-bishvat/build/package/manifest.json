@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "kind": "theme",
+  "minKav": 48,
+  "api": 5,
+  "name": "season-tu-bishvat",
+  "displayName": "Seasonal: Tu BiShvat",
+  "displayNameHe": "עונתי: ט״ו בשבט",
+  "version": "1.0.0",
+  "release": 1,
+  "description": "Almond-blossom pink over plum, with spring green water marks. Dark, OLED and light looks, with a map to match. Colors only.",
+  "descriptionHe": "ורוד פריחת שקדיה על שזיף. מראה כהה, OLED ובהיר, עם מפה תואמת. צבעים בלבד.",
+  "contributions": [],
+  "theme": {
+    "looks": {
+      "dark": {
+        "bg": "#1B1420",
+        "surface": "#29222D",
+        "surfaceRaised": "#342E39",
+        "fill": "#3D3741",
+        "fillStrong": "#524C56",
+        "separator": "#5F5A63",
+        "borderStrong": "#8D8A90",
+        "text": "#F6F6F6",
+        "textSecondary": "#CDCBCE",
+        "textTertiary": "#A8A6AA",
+        "surface2": "#2D2732",
+        "surface3": "#39333D",
+        "surface4": "#443E48",
+        "sunken": "#120D15",
+        "routeIdle": "#98959B",
+        "realtime": "#6EE7B7",
+        "problem": "#FFC66B",
+        "critical": "#FF8A8A",
+        "accent": "#F7A8C8"
+      },
+      "oled": {
+        "bg": "#000000",
+        "surface": "#0C090E",
+        "surfaceRaised": "#16101A",
+        "fill": "#3D3741",
+        "fillStrong": "#524C56",
+        "separator": "#5F5A63",
+        "borderStrong": "#8D8A90",
+        "text": "#F6F6F6",
+        "textSecondary": "#CDCBCE",
+        "textTertiary": "#A8A6AA",
+        "surface2": "#2D2732",
+        "surface3": "#39333D",
+        "surface4": "#443E48",
+        "sunken": "#000000",
+        "routeIdle": "#98959B",
+        "realtime": "#6EE7B7",
+        "problem": "#FFC66B",
+        "critical": "#FF8A8A",
+        "accent": "#F7A8C8"
+      },
+      "light": {
+        "bg": "#FFF5F8",
+        "surface": "#FFFCFD",
+        "surfaceRaised": "#FFFFFF",
+        "fill": "#F2E9EC",
+        "fillStrong": "#E6DCDF",
+        "separator": "#C7BFC1",
+        "borderStrong": "#736E70",
+        "text": "#040305",
+        "textSecondary": "#0C090E",
+        "textTertiary": "#110C14",
+        "surface2": "#F7EEF1",
+        "surface3": "#F0E6E9",
+        "surface4": "#E8DFE2",
+        "sunken": "#F5EBEE",
+        "routeIdle": "#807A7C",
+        "realtime": "#0A7D55",
+        "problem": "#8A5300",
+        "critical": "#B3261E",
+        "accent": "#D92671"
+      }
+    },
+    "map": {
+      "dark": {
+        "ground": "#140F18",
+        "ink": "#CFCDCF",
+        "water": "#2B2250"
+      },
+      "oled": {
+        "ground": "#000000",
+        "ink": "#CACACA",
+        "water": "#2B2250"
+      },
+      "light": {
+        "ground": "#FFF7F9",
+        "ink": "#040305",
+        "water": "#E3DCF2"
+      }
+    }
+  }
+}
