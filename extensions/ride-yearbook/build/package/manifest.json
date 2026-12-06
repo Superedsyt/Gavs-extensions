@@ -1,0 +1,63 @@
+{
+  "format": 1,
+  "name": "ride-yearbook",
+  "icon": "icon.png",
+  "issues": "https://github.com/Superedsyt/Gavs-extensions/issues",
+  "displayName": "Ride Yearbook",
+  "displayNameHe": "שנה בנסיעות",
+  "version": "1.1.1",
+  "release": 3,
+  "minKav": 48,
+  "api": 5,
+  "description": "Your year in rides, as a picture you can share and a page of numbers: rides, kilometers and hours on board, your top lines and stops, longest ride, busiest day, longest streak, when in the week and the day you ride, and a little rider personality. It counts the trips you follow in Kav (Start on a trip's page) once you allow it, keeps them on this phone, and starts from the day you switch it on. Saving the picture to your gallery and sharing it happen only when you tap. Includes settings for the default year view, walking statistics, rider personality, top stops and top-list length.",
+  "descriptionHe": "השנה שלכם בנסיעות, כתמונה שאפשר לשתף וכדף של מספרים: נסיעות, קילומטרים ושעות על הקו, הקווים והתחנות המובילים, הנסיעה הארוכה ביותר, היום העמוס ביותר, הרצף הארוך ביותר, מתי בשבוע וביום אתם נוסעים, ואפיון נוסע קטן. הוא סופר את הנסיעות שאתם עוקבים אחריהן ב-Kav (התחלה בדף הנסיעה) אחרי שתאשרו, שומר אותן בטלפון הזה ומתחיל מהיום שהפעלתם אותו. שמירת התמונה בגלריה ושיתוף קורים רק כשאתם לוחצים. כולל הגדרות לתצוגת ברירת המחדל, נתוני הליכה, אפיון הנוסע, תחנות מובילות ואורך הרשימות.",
+  "native": {
+    "dex": "classes.dex",
+    "entry": "org.example.rideyearbook.RideYearbook"
+  },
+  "permissions": [
+    "saves-pictures"
+  ],
+  "contributions": [
+    {
+      "id": "follow",
+      "capability": "trips.follow"
+    },
+    {
+      "id": "card",
+      "capability": "slot.home"
+    },
+    {
+      "id": "screens",
+      "capability": "page.provide"
+    }
+  ],
+  "pages": [
+    {
+      "id": "yearbook",
+      "title": {
+        "en": "Ride Yearbook",
+        "he": "שנה בנסיעות"
+      },
+      "tab": true
+    }
+  ],
+  "reasons": {
+    "slot.home": {
+      "en": "Shows your year's rides and kilometers on Home",
+      "he": "מציג בבית את הנסיעות והקילומטרים של השנה"
+    },
+    "page.provide": {
+      "en": "Your yearbook page, with a picture to share",
+      "he": "דף השנה שלכם, עם תמונה לשיתוף"
+    },
+    "tab": {
+      "en": "You can pin the yearbook as a tab",
+      "he": "אפשר לקבע את הדף כלשונית"
+    },
+    "data": {
+      "en": "Your rides are kept on this phone only",
+      "he": "הנסיעות נשמרות בטלפון זה בלבד"
+    }
+  }
+}

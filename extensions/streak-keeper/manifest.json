@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "name": "streak-keeper",
+  "icon": "icon.png",
+  "issues": "https://github.com/Superedsyt/Gavs-extensions/issues",
+  "displayName": "Streak Keeper",
+  "version": "1.1.0",
+  "release": 2,
+  "minKav": 48,
+  "api": 5,
+  "description": "Counts calendar days on which you complete a followed Kav trip, with your current and best streak.",
+  "native": {
+    "dex": "classes.dex",
+    "entry": "org.kavext.streak.StreakKeeper"
+  },
+  "contributions": [
+    {
+      "id": "home",
+      "capability": "slot.home"
+    },
+    {
+      "id": "follow",
+      "capability": "trips.follow"
+    }
+  ]
+}

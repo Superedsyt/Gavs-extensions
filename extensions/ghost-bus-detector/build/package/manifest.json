@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "name": "ghost-bus-detector",
+  "icon": "icon.png",
+  "issues": "https://github.com/Superedsyt/Gavs-extensions/issues",
+  "displayName": "Ghost-Bus Detector",
+  "version": "1.1.0",
+  "release": 2,
+  "minKav": 48,
+  "api": 5,
+  "description": "Checks a selected stop and line against live departure and vehicle reports, flagging suspicious gaps for review.",
+  "native": {
+    "dex": "classes.dex",
+    "entry": "org.kavext.ghost.GhostBusDetector"
+  },
+  "contributions": [
+    {
+      "id": "home",
+      "capability": "slot.home"
+    }
+  ]
+}
