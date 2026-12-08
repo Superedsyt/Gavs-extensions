@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "name": "followed-trip-widget",
+  "displayName": "Followed Trip Widget",
+  "displayNameHe": "ווידג׳ט הנסיעה במעקב",
+  "version": "1.0.0",
+  "release": 1,
+  "minKav": 48,
+  "api": 5,
+  "description": "Shows the trip you are currently following on a resizable phone home-screen widget.",
+  "descriptionHe": "מציג בווידג׳ט במסך הבית את הנסיעה שנמצאת כרגע במעקב.",
+  "native": {
+    "dex": "classes.dex",
+    "entry": "org.gav.extensions.followedtrip.FollowedTripWidget"
+  },
+  "contributions": [
+    {
+      "id": "follow",
+      "capability": "trips.follow"
+    },
+    {
+      "id": "widget",
+      "capability": "widget.provide"
+    }
+  ],
+  "widgets": [
+    {
+      "id": "followed",
+      "size": "wide",
+      "title": {
+        "en": "Followed trip",
+        "he": "הנסיעה במעקב"
+      },
+      "description": {
+        "en": "Live progress and estimated arrival for your followed trip",
+        "he": "התקדמות וזמן הגעה משוער של הנסיעה במעקב"
+      }
+    }
+  ]
+}

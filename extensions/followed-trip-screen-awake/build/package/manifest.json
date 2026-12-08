@@ -1,0 +1,78 @@
+{
+  "format": 1,
+  "name": "followed-trip-screen-awake",
+  "displayName": "Followed Trip Screen Awake",
+  "displayNameHe": "המסך נשאר דולק בנסיעה",
+  "version": "1.0.0",
+  "release": 1,
+  "minKav": 48,
+  "api": 5,
+  "description": "Keeps the screen awake in Kav while you are following a trip, then releases it when the trip ends or the safety timer expires.",
+  "descriptionHe": "משאיר את המסך דולק בקו בזמן מעקב אחר נסיעה, ומשחרר אותו כשהנסיעה מסתיימת או כשמגבלת הזמן מסתיימת.",
+  "native": {
+    "dex": "classes.dex",
+    "entry": "org.gav.extensions.screenawake.FollowedTripScreenAwake"
+  },
+  "contributions": [
+    {
+      "id": "follow",
+      "capability": "trips.follow"
+    },
+    {
+      "id": "overlay",
+      "capability": "part.screen.overlay"
+    }
+  ],
+  "settings": [
+    {
+      "key": "enabled",
+      "type": "toggle",
+      "label": {
+        "en": "Keep screen on during followed trips",
+        "he": "להשאיר מסך דולק בזמן נסיעה במעקב"
+      },
+      "default": true
+    },
+    {
+      "key": "mode",
+      "type": "choice",
+      "label": {
+        "en": "When to keep the screen on",
+        "he": "מתי להשאיר את המסך דולק"
+      },
+      "default": "ride",
+      "options": [
+        {
+          "value": "ride",
+          "label": {
+            "en": "Only while riding",
+            "he": "רק בזמן נסיעה"
+          }
+        },
+        {
+          "value": "all",
+          "label": {
+            "en": "During the entire followed trip",
+            "he": "לאורך כל הנסיעה במעקב"
+          }
+        }
+      ]
+    },
+    {
+      "key": "limit",
+      "type": "number",
+      "label": {
+        "en": "Maximum screen-on time",
+        "he": "משך מרבי להשארת המסך דולק"
+      },
+      "min": 15,
+      "max": 180,
+      "step": 15,
+      "default": 120,
+      "unit": {
+        "en": "min",
+        "he": "דקות"
+      }
+    }
+  ]
+}
