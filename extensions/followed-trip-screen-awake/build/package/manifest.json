@@ -1,6 +1,8 @@
 {
   "format": 1,
   "name": "followed-trip-screen-awake",
+  "icon": "icon.png",
+  "issues": "https://github.com/Superedsyt/Gavs-extensions/issues",
   "displayName": "Followed Trip Screen Awake",
   "displayNameHe": "המסך נשאר דולק בנסיעה",
   "version": "1.0.0",

@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "name": "speak-the-board",
+  "icon": "icon.png",
+  "issues": "https://github.com/Superedsyt/Gavs-extensions/issues",
+  "displayName": "Speak the Board",
+  "displayNameHe": "הקראת הלוח",
+  "version": "1.0.0",
+  "release": 1,
+  "minKav": 48,
+  "api": 5,
+  "description": "Reads a stop's next departures aloud, for riders who can't read the board or would rather listen: \"Line 18 to Azrieli, in 4 minutes. Line 480 to Herzliya, in 11 minutes.\" A Listen row on every stop board; tap it again to stop. It can also start by itself when you open a board. It uses live times where Kav has them, says when a bus is cancelled, and speaks with the voice your phone already has, in Kav's language. It works with TalkBack and needs no account or network of its own.",
+  "descriptionHe": "מקריא בקול את היציאות הבאות מתחנה, לנוסעים שלא יכולים לקרוא את הלוח או מעדיפים להאזין: \"קו 18 לעזריאלי, בעוד 4 דקות. קו 480 להרצליה, בעוד 11 דקות.\" שורת האזנה בכל לוח תחנה; הקשה נוספת עוצרת. אפשר גם שיתחיל מעצמו כשפותחים לוח. משתמש בזמנים חיים כש-Kav מכיר אותם, אומר כשקו מבוטל, ומדבר בקול שכבר יש בטלפון, בשפה של Kav. עובד עם TalkBack ולא צריך חשבון או רשת משלו.",
+  "native": { "dex": "classes.dex", "entry": "org.example.speakboard.SpeakBoard" },
+  "contributions": [ { "id": "listen", "capability": "slot.stop" } ],
+  "settings": [
+    { "key": "count", "type": "number", "label": { "en": "How many departures to read", "he": "כמה יציאות להקריא" }, "min": 1, "max": 6, "default": 3, "step": 1 },
+    { "key": "rate", "type": "number", "label": { "en": "Speaking speed", "he": "מהירות הדיבור" }, "min": 60, "max": 160, "default": 100, "step": 10, "unit": { "en": "%", "he": "%" } },
+    { "key": "auto", "type": "toggle", "default": false, "label": { "en": "Start reading when I open a stop board", "he": "להתחיל להקריא כשאני פותח לוח תחנה" } },
+    { "key": "say_stop", "type": "toggle", "default": true, "label": { "en": "Say the stop's name first", "he": "להגיד קודם את שם התחנה" } },
+    { "key": "platform", "type": "toggle", "default": true, "label": { "en": "Say the platform for trains", "he": "להגיד את הרציף ברכבות" } }
+  ],
+  "reasons": {
+    "slot.stop": { "en": "Adds a Listen row to each stop board", "he": "מוסיף שורת האזנה לכל לוח תחנה" }
+  }
+}

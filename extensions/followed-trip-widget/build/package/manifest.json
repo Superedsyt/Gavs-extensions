@@ -1,6 +1,8 @@
 {
   "format": 1,
   "name": "followed-trip-widget",
+  "icon": "icon.png",
+  "issues": "https://github.com/Superedsyt/Gavs-extensions/issues",
   "displayName": "Followed Trip Widget",
   "displayNameHe": "ווידג׳ט הנסיעה במעקב",
   "version": "1.0.0",

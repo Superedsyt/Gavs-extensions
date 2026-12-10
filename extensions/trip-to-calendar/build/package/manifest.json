@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "name": "trip-to-calendar",
+  "displayName": "Trip to Calendar",
+  "displayNameHe": "נסיעה ליומן",
+  "version": "1.0.0",
+  "release": 1,
+  "minKav": 48,
+  "api": 5,
+  "description": "Two lines on every trip's page: Add to calendar (your calendar app opens with the trip's title, times, start and steps filled in) and Share the trip as text, in English or Hebrew, short or with every step. It uses the route's own times, live ones when Kav has them. It works through Android's own calendar and share screens, so it needs no permission and sends nothing itself.",
+  "descriptionHe": "שתי שורות בכל דף נסיעה: הוספה ליומן (אפליקציית היומן נפתחת עם כותרת הנסיעה, הזמנים, נקודת ההתחלה והשלבים כבר מלאים) ושיתוף הנסיעה כטקסט, בעברית או באנגלית, קצר או עם כל שלב. משתמש בזמני המסלול עצמו, חיים כש-Kav מכיר אותם. עובד דרך מסכי היומן והשיתוף של אנדרואיד, ולכן לא צריך הרשאה ולא שולח דבר בעצמו.",
+  "native": { "dex": "classes.dex", "entry": "org.example.tripcal.TripCal" },
+  "contributions": [ { "id": "lines", "capability": "slot.trip" } ],
+  "settings": [
+    { "key": "share_lang", "type": "choice", "default": "kav", "label": { "en": "Language of the shared text", "he": "שפת הטקסט המשותף" },
+      "options": [
+        { "value": "kav", "label": { "en": "Kav's language", "he": "השפה של Kav" } },
+        { "value": "en", "label": { "en": "English", "he": "אנגלית" } },
+        { "value": "he", "label": { "en": "Hebrew", "he": "עברית" } } ] },
+    { "key": "detail", "type": "choice", "default": "full", "label": { "en": "What the text says", "he": "מה כתוב בטקסט" },
+      "options": [
+        { "value": "full", "label": { "en": "Every step", "he": "כל שלב" } },
+        { "value": "short", "label": { "en": "One line", "he": "שורה אחת" } } ] }
+  ],
+  "reasons": {
+    "slot.trip": { "en": "Adds Add to calendar and Share lines to a trip's page", "he": "מוסיף שורות הוספה ליומן ושיתוף לדף נסיעה" }
+  }
+}

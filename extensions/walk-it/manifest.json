@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "name": "walk-it",
+  "icon": "icon.png",
+  "issues": "https://github.com/Superedsyt/Gavs-extensions/issues",
+  "displayName": "Walk It?",
+  "displayNameHe": "אולי ללכת?",
+  "version": "1.0.0",
+  "release": 1,
+  "minKav": 48,
+  "api": 5,
+  "description": "Tags search results where walking would do. \"Walking is about as fast\" when the whole trip on foot takes about as long as the route; and, for a single ride, a tag such as \"Line 18: a 4 min walk, you wait 9\" when the walk between its stops is shorter than the wait plus the ride, or \"Line 18 is 400 m: walkable\" for a short hop. It works out distances on the phone from the route's own stops and your walking pace; no network, nothing sent.",
+  "descriptionHe": "מתייג תוצאות חיפוש שבהן אפשר פשוט ללכת. \"הליכה מהירה בערך באותה מידה\" כשכל הדרך ברגל לוקחת בערך כמו המסלול; ולנסיעה בודדת תג כמו \"קו 18: הליכה של 4 דק׳, ואתם מחכים 9\" כשההליכה בין התחנות קצרה מההמתנה והנסיעה, או \"קו 18 הוא 400 מ׳: אפשר ללכת\" לקפיצה קצרה. מחשב מרחקים בטלפון לפי תחנות המסלול ולפי קצב ההליכה שלכם; בלי רשת ובלי לשלוח דבר.",
+  "native": { "dex": "classes.dex", "entry": "org.example.walkit.WalkIt" },
+  "contributions": [ { "id": "tags", "capability": "results.annotate" } ],
+  "settings": [
+    { "key": "pace", "type": "choice", "default": "usual", "label": { "en": "Your walking pace", "he": "קצב ההליכה שלכם" },
+      "options": [
+        { "value": "slow", "label": { "en": "Slow (4 km/h)", "he": "איטי (4 קמ״ש)" } },
+        { "value": "usual", "label": { "en": "Usual (5 km/h)", "he": "רגיל (5 קמ״ש)" } },
+        { "value": "fast", "label": { "en": "Fast (6 km/h)", "he": "מהיר (6 קמ״ש)" } } ] },
+    { "key": "margin", "type": "number", "label": { "en": "Count walking as about as fast within", "he": "לספור הליכה כמהירה בערך באותה מידה בטווח של" }, "min": 0, "max": 15, "default": 3, "step": 1, "unit": { "en": "min", "he": "דק׳" } },
+    { "key": "hop", "type": "number", "label": { "en": "A ride this short is walkable", "he": "נסיעה קצרה כזו ניתנת ללכת" }, "min": 200, "max": 1500, "default": 500, "step": 100, "unit": { "en": "m", "he": "מ׳" } }
+  ],
+  "tags": { "walk_all": { "en": "Walking is about as fast", "he": "הליכה מהירה בערך באותה מידה" } },
+  "reasons": {
+    "results.annotate": { "en": "Tags results where walking would be about as fast", "he": "מתייג תוצאות שבהן הליכה מהירה בערך באותה מידה" },
+    "searches": { "en": "Reads the routes of your searches to compare with walking", "he": "קורא את המסלולים בחיפושים כדי להשוות להליכה" }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "name": "arrival-ping",
+  "displayName": "Arrival Ping",
+  "displayNameHe": "הודעת הגעה",
+  "version": "1.0.0",
+  "release": 1,
+  "minKav": 48,
+  "api": 5,
+  "description": "When a trip you follow arrives, a notification offers to tell someone in one tap: \"Arrived at Azrieli, 8:36. Text Dana?\" The text opens in your messages app already written; you press send. It can also say you are a few minutes away. Choose up to two people (kept on this phone), the words, and, if you like, to ping only when you arrive near a place such as home. It never sends anything itself and needs no SMS permission.",
+  "descriptionHe": "כשנסיעה שאתם עוקבים אחריה מגיעה, התראה מציעה להודיע למישהו בהקשה אחת: \"הגעתי לעזריאלי, 8:36. לשלוח לדנה?\" ההודעה נפתחת באפליקציית ההודעות כשהיא כבר כתובה, ואתם לוחצים שליחה. אפשר גם להגיד שאתם במרחק כמה דקות. בוחרים עד שני אנשים (נשמרים בטלפון הזה), את הניסוח, ואם רוצים, להודיע רק כשמגיעים ליד מקום כמו הבית. הוא לא שולח דבר בעצמו ולא צריך הרשאת SMS.",
+  "native": { "dex": "classes.dex", "entry": "org.example.arrivalping.ArrivalPing" },
+  "adds": ["notifications"],
+  "contributions": [ { "id": "follow", "capability": "trips.follow" } ],
+  "settings": [
+    { "key": "notify", "type": "toggle", "default": true, "label": { "en": "Offer to tell someone when I arrive", "he": "להציע להודיע למישהו כשאני מגיע" } },
+    { "key": "contact1_name", "type": "text", "maxLength": 40, "default": "", "label": { "en": "First person: name", "he": "אדם ראשון: שם" } },
+    { "key": "contact1_phone", "type": "text", "maxLength": 20, "default": "", "label": { "en": "First person: phone number", "he": "אדם ראשון: מספר טלפון" } },
+    { "key": "contact2_name", "type": "text", "maxLength": 40, "default": "", "label": { "en": "Second person: name", "he": "אדם שני: שם" } },
+    { "key": "contact2_phone", "type": "text", "maxLength": 20, "default": "", "label": { "en": "Second person: phone number", "he": "אדם שני: מספר טלפון" } },
+    { "key": "message", "type": "text", "maxLength": 140, "default": "", "label": { "en": "Words ({place} and {time} are filled in; empty for the default)", "he": "הניסוח ({place} ו-{time} מתמלאים; ריק לברירת המחדל)" } },
+    { "key": "early", "type": "number", "label": { "en": "Also offer this many minutes before arriving (0: off)", "he": "להציע גם כך וכך דקות לפני ההגעה (0: כבוי)" }, "min": 0, "max": 15, "default": 0, "step": 1, "unit": { "en": "min", "he": "דק׳" } },
+    { "key": "min_minutes", "type": "number", "label": { "en": "Only for trips at least this long", "he": "רק לנסיעות ארוכות לפחות כך" }, "min": 0, "max": 60, "default": 5, "step": 5, "unit": { "en": "min", "he": "דק׳" } },
+    { "key": "only_near", "type": "place", "label": { "en": "Only when I arrive near (optional)", "he": "רק כשאני מגיע ליד (לא חובה)" } }
+  ],
+  "reasons": {
+    "notifications": { "en": "A notification when a trip you follow arrives, to tell someone", "he": "התראה כשנסיעה שאתם עוקבים אחריה מגיעה, כדי להודיע למישהו" }
+  }
+}
