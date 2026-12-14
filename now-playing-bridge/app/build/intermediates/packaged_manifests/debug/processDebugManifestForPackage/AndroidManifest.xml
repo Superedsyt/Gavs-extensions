@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="org.example.nowplayingbridge"
+    android:versionCode="2"
+    android:versionName="1.1" >
+
+    <uses-sdk
+        android:minSdkVersion="26"
+        android:targetSdkVersion="35" />
+
+    <!-- To choose the Kav app from the list of apps that have a launcher icon. No "all packages" permission is needed. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+    <application
+        android:allowBackup="false"
+        android:debuggable="true"
+        android:extractNativeLibs="false"
+        android:icon="@android:drawable/ic_media_play"
+        android:label="Now Playing Bridge"
+        android:theme="@android:style/Theme.DeviceDefault.Light" >
+        <activity
+            android:name="org.example.nowplayingbridge.MainActivity"
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- The extension's buttons reach the app through a PendingIntent each message carries, so this isn't open to other apps. -->
+        <receiver
+            android:name="org.example.nowplayingbridge.ControlReceiver"
+            android:exported="false" />
+
+        <!-- Android lets an app read what other apps are playing only through notification access, which you grant it in Settings. -->
+        <service
+            android:name="org.example.nowplayingbridge.NowPlayingListener"
+            android:exported="true"
+            android:label="Now Playing Bridge"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" >
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+    </application>
+
+</manifest>

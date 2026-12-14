@@ -1,0 +1,126 @@
+{
+  "format": 1,
+  "name": "trip-music",
+  "icon": "icon.png",
+  "issues": "https://github.com/Superedsyt/Gavs-extensions/issues",
+  "displayName": "Trip Music",
+  "displayNameHe": "מוזיקה בנסיעה",
+  "version": "1.1.1",
+  "release": 3,
+  "minKav": 48,
+  "api": 5,
+  "description": "Control the music you are playing while you follow a trip, without leaving Kav: previous, play or pause, next, and volume down and up, in a bar under navigation's step dots and under the trip card on Home, and in a home screen widget. It works with whatever music app is playing, through Android's own media keys. Optionally it pauses the music a minute before you get off, so you hear the stop, and starts it again when you arrive. Install the companion Now Playing Bridge app too, and the bar also shows the song, the artist, the cover and a progress bar: Android gives those only to an app with notification access, so the bridge app reads them and passes them on, and nothing leaves the phone.",
+  "descriptionHe": "שליטה במוזיקה שמתנגנת בזמן שאתם עוקבים אחרי נסיעה, בלי לצאת מ-Kav: הקודם, ניגון או השהיה, הבא, והנמכה והגברה של עוצמת הקול, בסרגל מתחת לנקודות השלבים בניווט ומתחת לכרטיס הנסיעה בבית, ובווידג׳ט במסך הבית. עובד עם כל אפליקציית מוזיקה שמנגנת, דרך מקשי המדיה של אנדרואיד. אפשר שישהה את המוזיקה דקה לפני הירידה, כדי ששומעים את התחנה, ויחזור לנגן כשמגיעים. אם מתקינים גם את אפליקציית Now Playing Bridge, הסרגל מציג גם את השיר, האמן, התמונה וסרגל התקדמות: אנדרואיד מוסרת אותם רק לאפליקציה עם גישה להתראות, ולכן אפליקציית הגשר קוראת אותם ומעבירה הלאה, ושום דבר לא יוצא מהטלפון.",
+  "native": {
+    "dex": "classes.dex",
+    "entry": "org.example.tripmusic.TripMusic"
+  },
+  "permissions": [
+    "controls-music-playback"
+  ],
+  "contributions": [
+    {
+      "id": "banner",
+      "capability": "part.nav.banner"
+    },
+    {
+      "id": "journey",
+      "capability": "part.home.journey"
+    },
+    {
+      "id": "follow",
+      "capability": "trips.follow"
+    },
+    {
+      "id": "widgets",
+      "capability": "widget.provide"
+    }
+  ],
+  "widgets": [
+    {
+      "id": "music",
+      "size": "wide",
+      "title": {
+        "en": "Trip music",
+        "he": "מוזיקה בנסיעה"
+      },
+      "description": {
+        "en": "Previous, play or pause, next and volume for the music you are playing",
+        "he": "הקודם, ניגון או השהיה, הבא ועוצמת קול למוזיקה שמתנגנת"
+      }
+    }
+  ],
+  "settings": [
+    {
+      "key": "show_banner",
+      "type": "toggle",
+      "default": true,
+      "label": {
+        "en": "Controls under navigation's step dots",
+        "he": "בקרים מתחת לנקודות השלבים בניווט"
+      }
+    },
+    {
+      "key": "show_home",
+      "type": "toggle",
+      "default": true,
+      "label": {
+        "en": "Controls under the trip card on Home",
+        "he": "בקרים מתחת לכרטיס הנסיעה בבית"
+      }
+    },
+    {
+      "key": "pause_before",
+      "type": "toggle",
+      "default": false,
+      "label": {
+        "en": "Pause the music before I get off",
+        "he": "להשהות את המוזיקה לפני שאני יורד"
+      }
+    },
+    {
+      "key": "warn",
+      "type": "number",
+      "label": {
+        "en": "Pause this long before getting off",
+        "he": "להשהות כך וכך זמן לפני הירידה"
+      },
+      "min": 1,
+      "max": 5,
+      "default": 1,
+      "step": 1,
+      "unit": {
+        "en": "min",
+        "he": "דק׳"
+      }
+    },
+    {
+      "key": "resume_end",
+      "type": "toggle",
+      "default": false,
+      "label": {
+        "en": "Play again when I arrive (only if I paused it)",
+        "he": "להמשיך לנגן כשאני מגיע (רק אם אני השהיתי)"
+      }
+    },
+    {
+      "key": "show_song",
+      "type": "toggle",
+      "default": true,
+      "label": {
+        "en": "Show the song and its progress (needs the Now Playing Bridge app)",
+        "he": "להציג את השיר ואת ההתקדמות (דורש את אפליקציית Now Playing Bridge)"
+      }
+    },
+    {
+      "key": "token",
+      "type": "text",
+      "maxLength": 24,
+      "default": "",
+      "label": {
+        "en": "Pairing code from the Now Playing Bridge app",
+        "he": "קוד צימוד מאפליקציית Now Playing Bridge"
+      }
+    }
+  ]
+}

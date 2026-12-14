@@ -1,6 +1,8 @@
 {
   "format": 1,
   "name": "arrival-ping",
+  "icon": "icon.png",
+  "issues": "https://github.com/Superedsyt/Gavs-extensions/issues",
   "displayName": "Arrival Ping",
   "displayNameHe": "הודעת הגעה",
   "version": "1.0.0",

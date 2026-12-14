@@ -1,6 +1,8 @@
 {
   "format": 1,
   "name": "speak-the-board",
+  "icon": "icon.png",
+  "issues": "https://github.com/Superedsyt/Gavs-extensions/issues",
   "displayName": "Speak the Board",
   "displayNameHe": "הקראת הלוח",
   "version": "1.0.0",

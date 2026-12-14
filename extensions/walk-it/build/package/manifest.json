@@ -1,6 +1,8 @@
 {
   "format": 1,
   "name": "walk-it",
+  "icon": "icon.png",
+  "issues": "https://github.com/Superedsyt/Gavs-extensions/issues",
   "displayName": "Walk It?",
   "displayNameHe": "אולי ללכת?",
   "version": "1.0.0",

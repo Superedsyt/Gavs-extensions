@@ -1,6 +1,8 @@
 {
   "format": 1,
   "name": "trip-to-calendar",
+  "icon": "icon.png",
+  "issues": "https://github.com/Superedsyt/Gavs-extensions/issues",
   "displayName": "Trip to Calendar",
   "displayNameHe": "נסיעה ליומן",
   "version": "1.0.0",

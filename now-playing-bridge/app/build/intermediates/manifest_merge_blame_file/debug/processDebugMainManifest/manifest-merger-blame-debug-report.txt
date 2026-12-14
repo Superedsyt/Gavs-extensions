@@ -1,0 +1,84 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="org.example.nowplayingbridge"
+4    android:versionCode="2"
+5    android:versionName="1.1" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <!-- To choose the Kav app from the list of apps that have a launcher icon. No "all packages" permission is needed. -->
+12    <queries>
+12-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:5:5-10:15
+13        <intent>
+13-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:6:9-9:18
+14            <action android:name="android.intent.action.MAIN" />
+14-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:7:13-65
+14-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:7:21-62
+15
+16            <category android:name="android.intent.category.LAUNCHER" />
+16-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:8:13-73
+16-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:8:23-70
+17        </intent>
+18    </queries>
+19
+20    <application
+20-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:12:5-42:19
+21        android:allowBackup="false"
+21-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:13:9-36
+22        android:debuggable="true"
+23        android:extractNativeLibs="false"
+24        android:icon="@android:drawable/ic_media_play"
+24-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:14:9-55
+25        android:label="Now Playing Bridge"
+25-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:15:9-43
+26        android:theme="@android:style/Theme.DeviceDefault.Light" >
+26-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:16:9-65
+27        <activity
+27-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:18:9-25:20
+28            android:name="org.example.nowplayingbridge.MainActivity"
+28-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:19:13-41
+29            android:exported="true" >
+29-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:20:13-36
+30            <intent-filter>
+30-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:21:13-24:29
+31                <action android:name="android.intent.action.MAIN" />
+31-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:7:13-65
+31-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:7:21-62
+32
+33                <category android:name="android.intent.category.LAUNCHER" />
+33-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:8:13-73
+33-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:8:23-70
+34            </intent-filter>
+35        </activity>
+36
+37        <!-- The extension's buttons reach the app through a PendingIntent each message carries, so this isn't open to other apps. -->
+38        <receiver
+38-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:28:9-30:40
+39            android:name="org.example.nowplayingbridge.ControlReceiver"
+39-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:29:13-44
+40            android:exported="false" />
+40-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:30:13-37
+41
+42        <!-- Android lets an app read what other apps are playing only through notification access, which you grant it in Settings. -->
+43        <service
+43-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:33:9-41:19
+44            android:name="org.example.nowplayingbridge.NowPlayingListener"
+44-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:34:13-47
+45            android:exported="true"
+45-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:35:13-36
+46            android:label="Now Playing Bridge"
+46-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:36:13-47
+47            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE" >
+47-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:37:13-87
+48            <intent-filter>
+48-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:38:13-40:29
+49                <action android:name="android.service.notification.NotificationListenerService" />
+49-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:39:17-99
+49-->C:\Users\Gavriel\Downloads\music bridge\now-playing-bridge\now-playing-bridge\app\src\main\AndroidManifest.xml:39:25-96
+50            </intent-filter>
+51        </service>
+52    </application>
+53
+54</manifest>
